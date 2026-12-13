@@ -157,6 +157,9 @@ svg [data-tip]:hover, svg [data-tip]:focus { opacity: .82; outline: none; }
   body { background: #fff; font-size: 11pt; }
   .topbar, footer.nav { display: none; }
   figure, .box { break-inside: avoid; }
+  .book-chapter { break-before: page; }
+  a { color: inherit; text-decoration: none; }
+  details > summary { display: none; }
 }
 @media (max-width: 600px) {
   body { font-size: 17px; }
